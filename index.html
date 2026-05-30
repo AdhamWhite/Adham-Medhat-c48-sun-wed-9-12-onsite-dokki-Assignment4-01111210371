@@ -5,48 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The UX Review</title>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ── NAV ── -->
+  <!--  NAV  -->
   <nav id="navbar">
-    <div class="container nav-inner">
+    <div class="container nav-inside">
       <div class="logo">The UX <span>Review</span></div>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
       <ul class="nav-links">
         <li><a href="#">Home</a></li>
         <li><a href="#">Latest Articles</a></li>
         <li><a href="#">Authors</a></li>
         <li><a href="#">Community</a></li>
       </ul>
-      <button class="btn-subscribe">Subscribe Now</button>
-      <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
-      </label>
+      <button class="btn-subscribe">SUBSCRIBE NOW</button>
     </div>
   </nav>
 
-  <!-- ── HERO ── -->
+  <!--  HERO  -->
   <section class="hero">
     <div class="bg-shape tl"></div>
     <div class="bg-shape tr"></div>
     <div class="bg-shape bl"></div>
     <div class="bg-shape br"></div>
-    <div class="container hero-inner">
+    <div class="container hero-inside">
       <div class="hero-left">
-        <span class="trending-badge">Trending Now</span>
+        <span class="trending-badge">🔥Trending Now</span>
         <h1 class="hero-headline">
           <span class="line-1">Brutal</span>
           <span class="line-2">Thoughts</span>
           <span class="line-3">Bold Ideas</span>
         </h1>
-        <p class="hero-desc">
+        <p class="hero-descrip">
           Raw, unfiltered content about tech, design, and culture.
           No sugar-coating, just pure truth that hits different.
         </p>
         <div class="hero-cta">
-          <button class="btn-primary">🚀 Start Reading</button>
-          <button class="btn-secondary">▶ Watch Intro</button>
+          <button class="btn-primary"><img class="icon" src="images/rocket-solid-full.png" alt="rocket"> Start Reading</button>
+          <button class="btn-secondary"><img class="icon" src="images/play-solid-full.png" alt="play"> Watch Intro</button>
         </div>
       </div>
       <div class="hero-right">
@@ -60,16 +58,16 @@
     </div>
   </section>
 
-  <!-- ── ARTICLES SECTION ── -->
+  <!--  ARTICLES SECTION  -->
   <section class="articles-section">
     <div class="container">
-      <div class="articles-section-header">
+      <div class="articles-layout">
+        <div class="articles-list">
+          <div class="articles-section-header">
         <h2 class="articles-section-title">Latest Articles</h2>
         <span class="fresh-badge">🔥 Fresh Content</span>
       </div>
-      <div class="articles-layout">
-        <div class="articles-list">
-          <div class="art-card">
+          <div class="art-card art-card-red">
             <div class="art-card-img-wrap">
               <span class="art-badge new">NEW</span>
               <img src="images/user-engagement-2.jpg" alt="user-engagement-2">
@@ -79,14 +77,14 @@
               <h3 class="art-card-title">Why Your Website Needs More Edge</h3>
               <p class="art-card-excerpt">Exploring the psychological impact of bold, unapologetic design choices on user engagement and brand perception in the digital age.</p>
               <div class="art-card-meta">
-                <span class="meta-item">👤 BY ALEX BRUTAL</span>
-                <span class="meta-item">📅 JAN 8, 2025</span>
-                <span class="meta-item">🕐 5 MIN READ</span>
-                <span class="meta-item likes">❤️ 127</span>
+                <span class="meta-item"><img class="icon" src="images/user-solid-full.png" alt="user"> BY ALEX BRUTAL</span>
+                <span class="meta-item"><img class="icon" src="images/calendar-solid-full.png" alt="calender"> JAN 8, 2025</span>
+                <span class="meta-item"><img class="icon" src="images/clock-solid-full.png" alt="clock"> 5 MIN READ</span>
+                <span class="meta-item likes"><img class="icon" src="images/heart-solid-full-red.png" alt="heart"> 127</span>
               </div>
             </div>
           </div>
-          <div class="art-card">
+          <div class="art-card art-card-blue">
             <div class="art-card-img-wrap">
               <span class="art-badge hot">HOT</span>
               <img src="images/guide-to-typography.avif" alt="guide-to-typography">
@@ -96,14 +94,14 @@
               <h3 class="art-card-title">Typography That Screams</h3>
               <p class="art-card-excerpt">How to choose and implement bold typography that commands attention without sacrificing readability or user experience.</p>
               <div class="art-card-meta">
-                <span class="meta-item">👤 BY Arnold Reeve</span>
-                <span class="meta-item">📅 JAN 6, 2025</span>
-                <span class="meta-item">🕐 7 MIN READ</span>
-                <span class="meta-item likes">❤️ 89</span>
+                <span class="meta-item"><img class="icon" src="images/user-solid-full.png" alt="user"> BY Arnold Reeve</span>
+                <span class="meta-item"><img class="icon" src="images/calendar-solid-full.png" alt="calender"> JAN 6, 2025</span>
+                <span class="meta-item"><img class="icon" src="images/clock-solid-full.png" alt="clock"> 7 MIN READ</span>
+                <span class="meta-item likes"><img class="icon" src="images/heart-solid-full-red.png" alt="heart"> 89</span>
               </div>
             </div>
           </div>
-          <div class="art-card">
+          <div class="art-card art-card-violet">
             <div class="art-card-img-wrap">
               <span class="art-badge viral">VIRAL</span>
               <img src="images/anti-instagram.jpg" alt="anti-instagram">
@@ -113,10 +111,10 @@
               <h3 class="art-card-title">The Anti-Instagram Movement</h3>
               <p class="art-card-excerpt">Young creators are abandoning polished feeds for raw, authentic content that celebrates imperfection and real human connection.</p>
               <div class="art-card-meta">
-                <span class="meta-item">👤 BY MIKE EDGE</span>
-                <span class="meta-item">📅 JAN 4, 2025</span>
-                <span class="meta-item">🕐 4 MIN READ</span>
-                <span class="meta-item likes">❤️ 203</span>
+                <span class="meta-item"><img class="icon" src="images/user-solid-full.png" alt="user"> BY MIKE EDGE</span>
+                <span class="meta-item"><img class="icon" src="images/calendar-solid-full.png" alt="calender"> JAN 4, 2025</span>
+                <span class="meta-item"><img class="icon" src="images/clock-solid-full.png" alt="clock"> 4 MIN READ</span>
+                <span class="meta-item likes"><img class="icon" src="images/heart-solid-full-red.png" alt="heart"> 203</span>
               </div>
             </div>
           </div>
@@ -127,21 +125,21 @@
             <h3 class="sidebar-box-title">Trending Now</h3>
             <ul class="trending-list">
               <li class="trending-item">
-                <span class="trend-num">01</span>
+                <span class="trend-num trend-num-red">01</span>
                 <div class="trend-info">
                   <span class="trend-title">The Death of Minimalism</span>
                   <span class="trend-meta">12.5K reads · 🔥 Trending</span>
                 </div>
               </li>
               <li class="trending-item">
-                <span class="trend-num">02</span>
+                <span class="trend-num trend-num-blue">02</span>
                 <div class="trend-info">
                   <span class="trend-title">Chaos as a Design System</span>
                   <span class="trend-meta">8.2K reads · ⚡ Rising</span>
                 </div>
               </li>
               <li class="trending-item">
-                <span class="trend-num">03</span>
+                <span class="trend-num trend-num-violet">03</span>
                 <div class="trend-info">
                   <span class="trend-title">Digital Rebellion</span>
                   <span class="trend-meta">6.7K reads · 🔥 Hot</span>
@@ -164,7 +162,7 @@
     </div>
   </section>
 
-  <!-- ── MEET THE AUTHORS ── -->
+  <!--  MEET THE AUTHORS  -->
   <section class="authors-section">
     <div class="bg-shape tl"></div>
     <div class="bg-shape tr"></div>
@@ -186,9 +184,9 @@
           <p class="author-role">Tech Critic &amp; Design Rebel</p>
           <p class="author-bio">Destroying conventional wisdom one article at a time. 10+ years fighting the good fight against boring design and corporate BS.</p>
           <div class="author-socials">
-            <a href="#" class="social-btn"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
-            <a href="#" class="social-btn"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
-            <a href="#" class="social-btn"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
+            <a href="#" class="social-btn twitter"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
+            <a href="#" class="social-btn linkedin"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
+            <a href="#" class="social-btn instagram"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
           </div>
         </div>
         <div class="author-card author-card--mint">
@@ -200,12 +198,12 @@
           <p class="author-role">UX Anarchist &amp; Visual Provocateur</p>
           <p class="author-bio">Challenging design norms and creating chaos that actually works. Former corporate designer turned rebel with a cause.</p>
           <div class="author-socials">
-            <a href="#" class="social-btn"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
-            <a href="#" class="social-btn"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
-            <a href="#" class="social-btn"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
+            <a href="#" class="social-btn twitter"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
+            <a href="#" class="social-btn linkedin"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
+            <a href="#" class="social-btn instagram"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
           </div>
         </div>
-        <div class="author-card author-card--lilac">
+        <div class="author-card author-card--violet">
           <div class="author-card-top">
             <div class="author-avatar-wrap"><img src="images/avatar-3.jpg" alt="MIKE EDGE" class="author-avatar author-avatar--3"></div>
             <span class="author-role-badge badge-purple" style="transform:rotate(-5deg)">VIRAL</span>
@@ -214,16 +212,16 @@
           <p class="author-role">Cultural Critic &amp; Trend Destroyer</p>
           <p class="author-bio">Dissecting digital culture and exposing the truth behind viral trends. No filter, just facts that cut through the noise.</p>
           <div class="author-socials">
-            <a href="#" class="social-btn"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
-            <a href="#" class="social-btn"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
-            <a href="#" class="social-btn"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
+            <a href="#" class="social-btn twitter"><img src="images/twitter-brands-solid-full.png" alt="twitter"></a>
+            <a href="#" class="social-btn linkedin"><img src="images/linkedin-brands-solid-full.png" alt="linkedin"></a>
+            <a href="#" class="social-btn instagram"><img src="images/instagram-brands-solid-full.png" alt="instagram"></a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── JOIN THE REBELLION ── -->
+  <!--  JOIN THE REBELLION  -->
   <section class="rebellion-section">
     <div class="container">
       <div class="rebellion-header">
@@ -237,23 +235,23 @@
           <p class="rebellion-desc">Join thousands of designers, developers, and digital rebels who are tired of the same old boring content. Our community is where raw ideas meet bold execution and real change happens.</p>
           <ul class="rebellion-perks">
             <li class="perk-item">
-              <span class="perk-icon perk-icon--red">✔</span>
+              <span class="perk-icon perk-icon--red"><img src="images/check-solid-full.png" alt="checkmark"></span>
               <span>Weekly brutal insights newsletter with exclusive content</span>
             </li>
             <li class="perk-item">
-              <span class="perk-icon perk-icon--blue">💬</span>
+              <span class="perk-icon perk-icon--blue"><img src="images/discord-brands-solid-full.png" alt="discord"></span>
               <span>Exclusive community Discord access for real-time discussions</span>
             </li>
             <li class="perk-item">
-              <span class="perk-icon perk-icon--purple">★</span>
+              <span class="perk-icon perk-icon--purple"><img src="images/star-solid-full-white.png" alt="star"></span>
               <span>Early access to new articles before they go public</span>
             </li>
             <li class="perk-item">
-              <span class="perk-icon perk-icon--green">✎</span>
+              <span class="perk-icon perk-icon--green"><img src="images/pen-solid-full.png" alt="pen"></span>
               <span>Submit your own brutal takes and get featured</span>
             </li>
           </ul>
-          <button class="btn-join">🚀 JOIN NOW - IT'S FREE</button>
+          <button class="btn-join"><img class="icon" src="images/rocket-solid-full.png" alt="rocket"> JOIN NOW - IT'S FREE</button>
         </div>
         <div class="rebellion-right">
           <h3 class="testimonials-title">What Rebels Are Saying</h3>
@@ -283,7 +281,7 @@
     </div>
   </section>
 
-  <!-- ── FOOTER ── -->
+  <!--  FOOTER  -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
